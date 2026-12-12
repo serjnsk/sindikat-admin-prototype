@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,38286,t=>{"use strict";t.S([917600,"Badge,t,Card,N,Density,k,Hint,Y,ModelBadge,f"])}]);
